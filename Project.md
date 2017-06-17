@@ -1,11 +1,11 @@
 Problem statment:
-League of Legends players want to search their matching history and their friends’ matching history. They also want to look up some champion’ skills, skins and so on.
+User wants to know the weather of certain places.They also want to set one place as their resident weather.
 
 Proposed solution
-I will use Riot Games API to gain user data and champions’ data.
+I will use Yahoo weather api to weather data.
 
 3 potential domain object
-Champions’ data, user data, data of friends of user
+Weather
 
 3 potential human users for your domain
 admin, player, anonymous user
