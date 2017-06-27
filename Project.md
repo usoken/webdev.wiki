@@ -1,26 +1,25 @@
+This UPhotoGallery provide service for user to upload their own photos and create albums. User also can look up what photos or albums that other users created by their own or shared from flickr. A user is also able to add those photos or albums the favorite list. An anonymous user will be able to see some selected photos but they wont be allowed to view some details.
+
 Problem statment:
-User wants to know the weather of certain places.They also want to set one place as their resident weather.
+User wants to share their photos on web, and looks up other photos.
 
 Proposed solution
-I will use Yahoo weather api to weather data.
+This app will provide a database for user to store their photos online, and allow user to create albims to clean up their photos. 
 
 3 potential domain object
-Weather
+Photos, albums
 
 3 potential human users for your domain
-admin, player, anonymous user
+admin,Sharer, anonymous user
 
 3 goals that user could accomplish
-Admin user: CRUD
-Anonymous user: search for champions, view champion details, view recent LOL news
-Player:  look up for champions / matching history / portfolio
+Admin user: CRUD users
+Anonymous user: see some selected photos
+Sharer:CRUD photos/albums
 
 2 relations with other users
 Admin user: CRUD
-Player: view other users’ portfolio / matching history
-Anonymous user: see comments about the champions that other users leave, see user portfolio image
+Sharer: view photos that shared by other users, following a user
 
 2 relations with other domain objects
-Admin user: CRUD
-Player: users’ portfolio / matching history
-Anonymous user: see/like comments about the champions that other users leave
+Sharer:CRUD photos/albums
