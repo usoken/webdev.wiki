@@ -1,1 +1,1 @@
-![](/Users/Chalmer/Desktop/uml.jpeg)
+![](https://github.com/usoken/wang-jiameng-webdev/blob/master/uml.jpeg)
